@@ -5,6 +5,8 @@
         static void Main(string[] args)
         {
             Console.WriteLine("Hello, World!");
+            //puase at end
+            Console.Read();
         }
     }
 }
